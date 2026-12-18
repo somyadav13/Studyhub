@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyHub - Engineering Student Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            Study<span>Hub</span>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search notes, subjects, papers...">
+
+            <button onclick="searchNotes()">
+                <i class="fa-solid fa-search"></i>
+            </button>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="notes.html">Notes</a>
+            <a href="pyq.html">PYQ</a>
+            <a href="technical.html">Skills</a>
+        </nav>
+
+        <div class="nav-buttons">
+
+            <button onclick="toggleDarkMode()" class="icon-btn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <a href="login.html" class="login-btn">
+                Login
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-small">
+                🎓 ENGINEERING STUDENT PLATFORM
+            </p>
+
+            <h1>
+                Everything You Need
+                <span>To Succeed</span>
+            </h1>
+
+            <p>
+                Notes, syllabus, previous year papers, exam tips,
+                technical skills and placement preparation —
+                all in one place.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="notes.html" class="primary-btn">
+                    Explore Notes
+                </a>
+
+                <a href="#branches" class="secondary-btn">
+                    Explore Subjects
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-card">
+
+            <div class="floating-card card-one">
+                <i class="fa-solid fa-book"></i>
+                <div>
+                    <b>500+</b>
+                    <small>Notes</small>
+                </div>
+            </div>
+
+            <div class="floating-card card-two">
+                <i class="fa-solid fa-file"></i>
+                <div>
+                    <b>1000+</b>
+                    <small>PYQ Papers</small>
+                </div>
+            </div>
+
+            <div class="floating-card card-three">
+                <i class="fa-solid fa-code"></i>
+                <div>
+                    <b>50+</b>
+                    <small>Technical Skills</small>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= QUICK STATS ================= -->
+
+    <section class="stats">
+
+        <div>
+            <i class="fa-solid fa-book-open"></i>
+            <h2>500+</h2>
+            <p>Study Notes</p>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-file-circle-check"></i>
+            <h2>1000+</h2>
+            <p>Previous Papers</p>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h2>4</h2>
+            <p>Engineering Years</p>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-code"></i>
+            <h2>50+</h2>
+            <p>Technical Topics</p>
+        </div>
+
+    </section>
+
+
+    <!-- ================= BRANCHES ================= -->
+
+    <section class="section" id="branches">
+
+        <div class="section-title">
+
+            <p>START LEARNING</p>
+
+            <h2>
+                Choose Your Branch
+            </h2>
+
+            <span>
+                Select your engineering branch to explore study materials.
+            </span>
+
+        </div>
+
+
+        <div class="branch-grid">
+
+            <div class="branch-card" onclick="openBranch('CSE')">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <h3>Computer Science</h3>
+
+                <p>CSE</p>
+
+            </div>
+
+
+            <div class="branch-card" onclick="openBranch('IT')">
+
+                <i class="fa-solid fa-globe"></i>
+
+                <h3>Information Technology</h3>
+
+                <p>IT</p>
+
+            </div>
+
+
+            <div class="branch-card" onclick="openBranch('ECE')">
+
+                <i class="fa-solid fa-microchip"></i>
+
+                <h3>Electronics</h3>
+
+                <p>ECE</p>
+
+            </div>
+
+
+            <div class="branch-card" onclick="openBranch('ME')">
+
+                <i class="fa-solid fa-gears"></i>
+
+                <h3>Mechanical</h3>
+
+                <p>ME</p>
+
+            </div>
+
+
+            <div class="branch-card" onclick="openBranch('CE')">
+
+                <i class="fa-solid fa-building"></i>
+
+                <h3>Civil Engineering</h3>
+
+                <p>CE</p>
+
+            </div>
+
+
+            <div class="branch-card" onclick="openBranch('EE')">
+
+                <i class="fa-solid fa-bolt"></i>
+
+                <h3>Electrical</h3>
+
+                <p>EE</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= YEARS ================= -->
+
+    <section class="section light-section">
+
+        <div class="section-title">
+
+            <p>YOUR ACADEMIC YEAR</p>
+
+            <h2>Choose Your Year</h2>
+
+        </div>
+
+
+        <div class="year-grid">
+
+            <div onclick="selectYear(1)">
+                <span>01</span>
+                <h3>1st Year</h3>
+                <p>Basic Engineering</p>
+            </div>
+
+            <div onclick="selectYear(2)">
+                <span>02</span>
+                <h3>2nd Year</h3>
+                <p>Core Subjects</p>
+            </div>
+
+            <div onclick="selectYear(3)">
+                <span>03</span>
+                <h3>3rd Year</h3>
+                <p>Advanced Subjects</p>
+            </div>
+
+            <div onclick="selectYear(4)">
+                <span>04</span>
+                <h3>4th Year</h3>
+                <p>Projects & Placement</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= POPULAR NOTES ================= -->
+
+    <section class="section">
+
+        <div class="section-heading-row">
+
+            <div class="section-title left">
+
+                <p>POPULAR</p>
+
+                <h2>Featured Notes</h2>
+
+            </div>
+
+            <a href="notes.html" class="view-all">
+                View All →
+            </a>
+
+        </div>
+
+
+        <div class="notes-grid">
+
+
+            <div class="note-card">
+
+                <div class="note-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+
+                <div class="note-content">
+
+                    <span class="tag">CSE • 2nd Year</span>
+
+                    <h3>Data Structures</h3>
+
+                    <p>
+                        Complete notes covering arrays,
+                        linked lists, stacks, queues and trees.
+                    </p>
+
+                    <div class="note-bottom">
+
+                        <strong>₹50</strong>
+
+                        <button onclick="addToCart('Data Structures',50)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="note-card">
+
+                <div class="note-icon db">
+                    <i class="fa-solid fa-database"></i>
+                </div>
+
+                <div class="note-content">
+
+                    <span class="tag">CSE • 2nd Year</span>
+
+                    <h3>DBMS</h3>
+
+                    <p>
+                        SQL, normalization, ER diagrams,
+                        transactions and database concepts.
+                    </p>
+
+                    <div class="note-bottom">
+
+                        <strong>₹50</strong>
+
+                        <button onclick="addToCart('DBMS',50)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="note-card">
+
+                <div class="note-icon os">
+                    <i class="fa-solid fa-computer"></i>
+                </div>
+
+                <div class="note-content">
+
+                    <span class="tag">CSE • 3rd Year</span>
+
+                    <h3>Operating System</h3>
+
+                    <p>
+                        Processes, threads, scheduling,
+                        memory management and file systems.
+                    </p>
+
+                    <div class="note-bottom">
+
+                        <strong>₹50</strong>
+
+                        <button onclick="addToCart('Operating System',50)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FEATURES ================= -->
+
+    <section class="features-section">
+
+        <div class="section-title">
+
+            <p>ONE PLATFORM</p>
+
+            <h2>Everything Students Need</h2>
+
+        </div>
+
+
+        <div class="feature-grid">
+
+            <a href="notes.html" class="feature-card">
+
+                <i class="fa-solid fa-book"></i>
+
+                <h3>Complete Notes</h3>
+
+                <p>
+                    Subject and unit-wise engineering notes.
+                </p>
+
+            </a>
+
+
+            <a href="syllabus.html" class="feature-card">
+
+                <i class="fa-solid fa-list-check"></i>
+
+                <h3>Syllabus</h3>
+
+                <p>
+                    Complete syllabus for every subject.
+                </p>
+
+            </a>
+
+
+            <a href="pyq.html" class="feature-card">
+
+                <i class="fa-solid fa-file-lines"></i>
+
+                <h3>Previous Papers</h3>
+
+                <p>
+                    Previous year examination papers.
+                </p>
+
+            </a>
+
+
+            <a href="tips.html" class="feature-card">
+
+                <i class="fa-solid fa-lightbulb"></i>
+
+                <h3>Exam Tips</h3>
+
+                <p>
+                    Smart strategies for exam preparation.
+                </p>
+
+            </a>
+
+
+            <a href="technical.html" class="feature-card">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <h3>Technical Skills</h3>
+
+                <p>
+                    Learn coding and modern technologies.
+                </p>
+
+            </a>
+
+
+            <a href="technical.html" class="feature-card">
+
+                <i class="fa-solid fa-briefcase"></i>
+
+                <h3>Placement Prep</h3>
+
+                <p>
+                    Coding, aptitude and interview preparation.
+                </p>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CTA ================= -->
+
+    <section class="cta">
+
+        <h2>
+            Start Your Engineering Journey Today 🚀
+        </h2>
+
+        <p>
+            Study smarter. Learn technical skills.
+            Prepare for exams and placements.
+        </p>
+
+        <a href="register.html" class="primary-btn">
+            Create Free Account
+        </a>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+
+                <div class="logo">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    Study<span>Hub</span>
+                </div>
+
+                <p>
+                    Your complete engineering student
+                    learning platform.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>Platform</h3>
+
+                <a href="notes.html">Notes</a>
+                <a href="pyq.html">PYQ</a>
+                <a href="syllabus.html">Syllabus</a>
+                <a href="tips.html">Exam Tips</a>
+
+            </div>
+
+
+            <div>
+
+                <h3>Learning</h3>
+
+                <a href="technical.html">Technical Skills</a>
+                <a href="#">DSA</a>
+                <a href="#">Web Development</a>
+                <a href="#">Placement</a>
+
+            </div>
+
+
+            <div>
+
+                <h3>Account</h3>
+
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+                <a href="dashboard.html">Dashboard</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 StudyHub. All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+
+    <!-- CART -->
+
+    <div id="cartPopup" class="cart-popup">
+
+        <h3>
+            <i class="fa-solid fa-cart-shopping"></i>
+            Cart
+        </h3>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-total">
+            Total: ₹<span id="cartTotal">0</span>
+        </div>
+
+        <button onclick="checkout()" class="checkout-btn">
+            Demo Checkout
+        </button>
+
+    </div>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

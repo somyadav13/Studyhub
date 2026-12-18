@@ -1,0 +1,770 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Subject - StudyHub</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            Study<span>Hub</span>
+        </div>
+
+        <div class="search-box">
+
+            <input type="text" id="searchInput" placeholder="Search notes, subjects, papers...">
+
+            <button onclick="searchNotes()">
+                <i class="fa-solid fa-search"></i>
+            </button>
+
+        </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="notes.html">Notes</a>
+
+            <a href="pyq.html">PYQ</a>
+
+            <a href="technical.html">Skills</a>
+
+        </nav>
+
+        <div class="nav-buttons">
+
+            <button onclick="toggleDarkMode()" class="icon-btn">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+            <a href="login.html" class="login-btn">
+
+                Login
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= SUBJECT HEADER ================= -->
+
+    <section class="subject-header">
+
+        <div>
+
+            <span class="tag">
+                CSE • 2nd Year • 3rd Semester
+            </span>
+
+            <h1>
+                Data Structures
+            </h1>
+
+            <p>
+                Complete study material for Data Structures
+                including notes, syllabus, previous year papers,
+                important questions and exam tips.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SUBJECT CONTENT ================= -->
+
+    <section class="section">
+
+        <div class="subject-layout">
+
+
+            <!-- ================= LEFT CONTENT ================= -->
+
+            <div class="subject-main">
+
+
+                <!-- NOTES -->
+
+                <div class="subject-box">
+
+                    <div class="subject-box-header">
+
+                        <div>
+
+                            <span class="box-number">
+                                01
+                            </span>
+
+                            <h2>
+                                Complete Notes
+                            </h2>
+
+                        </div>
+
+                        <i class="fa-solid fa-book-open"></i>
+
+                    </div>
+
+
+                    <p>
+                        Complete unit-wise Data Structures
+                        notes covering all important concepts
+                        required for university examinations.
+                    </p>
+
+
+                    <div class="unit-list">
+
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            Unit 1 - Introduction & Arrays
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            Unit 2 - Linked Lists
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            Unit 3 - Stack & Queue
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            Unit 4 - Trees
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            Unit 5 - Graphs & Algorithms
+                        </div>
+
+                    </div>
+
+
+                    <div class="purchase-row">
+
+                        <strong>
+                            ₹50
+                        </strong>
+
+                        <button onclick="addToCart('Data Structures Complete Notes', 50)" class="primary-btn">
+
+                            <i class="fa-solid fa-cart-shopping"></i>
+
+                            Buy Notes
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SYLLABUS -->
+
+                <div class="subject-box">
+
+                    <div class="subject-box-header">
+
+                        <div>
+
+                            <span class="box-number">
+                                02
+                            </span>
+
+                            <h2>
+                                Complete Syllabus
+                            </h2>
+
+                        </div>
+
+                        <i class="fa-solid fa-list-check"></i>
+
+                    </div>
+
+
+                    <div class="syllabus-unit">
+
+                        <h3>
+                            Unit 1
+                        </h3>
+
+                        <p>
+                            Introduction to Data Structures,
+                            Arrays, Time Complexity and Searching.
+                        </p>
+
+                    </div>
+
+
+                    <div class="syllabus-unit">
+
+                        <h3>
+                            Unit 2
+                        </h3>
+
+                        <p>
+                            Linked Lists, Singly Linked List,
+                            Doubly Linked List and Circular Linked List.
+                        </p>
+
+                    </div>
+
+
+                    <div class="syllabus-unit">
+
+                        <h3>
+                            Unit 3
+                        </h3>
+
+                        <p>
+                            Stack, Queue, Circular Queue
+                            and Priority Queue.
+                        </p>
+
+                    </div>
+
+
+                    <div class="syllabus-unit">
+
+                        <h3>
+                            Unit 4
+                        </h3>
+
+                        <p>
+                            Trees, Binary Trees, Binary Search Tree
+                            and Tree Traversal.
+                        </p>
+
+                    </div>
+
+
+                    <div class="syllabus-unit">
+
+                        <h3>
+                            Unit 5
+                        </h3>
+
+                        <p>
+                            Graphs, BFS, DFS and
+                            Shortest Path Algorithms.
+                        </p>
+
+                    </div>
+
+
+                    <a href="syllabus.html" class="secondary-btn">
+
+                        View Full Syllabus
+
+                    </a>
+
+                </div>
+
+
+                <!-- IMPORTANT QUESTIONS -->
+
+                <div class="subject-box">
+
+                    <div class="subject-box-header">
+
+                        <div>
+
+                            <span class="box-number">
+                                03
+                            </span>
+
+                            <h2>
+                                Important Questions
+                            </h2>
+
+                        </div>
+
+                        <i class="fa-solid fa-star"></i>
+
+                    </div>
+
+
+                    <div class="question-list">
+
+                        <div>
+                            <span>Q1</span>
+                            What is a Data Structure?
+                        </div>
+
+                        <div>
+                            <span>Q2</span>
+                            Explain different types of linked lists.
+                        </div>
+
+                        <div>
+                            <span>Q3</span>
+                            Explain stack and its applications.
+                        </div>
+
+                        <div>
+                            <span>Q4</span>
+                            Explain Binary Search Tree.
+                        </div>
+
+                        <div>
+                            <span>Q5</span>
+                            Explain BFS and DFS.
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- EXAM TIPS -->
+
+                <div class="subject-box">
+
+                    <div class="subject-box-header">
+
+                        <div>
+
+                            <span class="box-number">
+                                04
+                            </span>
+
+                            <h2>
+                                Exam Tips
+                            </h2>
+
+                        </div>
+
+                        <i class="fa-solid fa-lightbulb"></i>
+
+                    </div>
+
+
+                    <ul class="tips-list">
+
+                        <li>
+                            Focus on definitions before starting
+                            complex topics.
+                        </li>
+
+                        <li>
+                            Practice diagrams for trees,
+                            linked lists and graphs.
+                        </li>
+
+                        <li>
+                            Solve previous year papers.
+                        </li>
+
+                        <li>
+                            Practice algorithms and their
+                            time complexities.
+                        </li>
+
+                        <li>
+                            Revise important questions before
+                            the examination.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- PREVIOUS YEAR PAPERS -->
+
+                <div class="subject-box">
+
+                    <div class="subject-box-header">
+
+                        <div>
+
+                            <span class="box-number">
+                                05
+                            </span>
+
+                            <h2>
+                                Previous Year Papers
+                            </h2>
+
+                        </div>
+
+                        <i class="fa-solid fa-file-pdf"></i>
+
+                    </div>
+
+
+                    <div class="paper-list">
+
+                        <div class="paper-item">
+
+                            <div>
+
+                                <strong>
+                                    Data Structures - 2025
+                                </strong>
+
+                                <small>
+                                    CSE • 3rd Semester
+                                </small>
+
+                            </div>
+
+                            <button onclick="alert('Demo PDF viewer')">
+
+                                View
+
+                            </button>
+
+                        </div>
+
+
+                        <div class="paper-item">
+
+                            <div>
+
+                                <strong>
+                                    Data Structures - 2024
+                                </strong>
+
+                                <small>
+                                    CSE • 3rd Semester
+                                </small>
+
+                            </div>
+
+                            <button onclick="alert('Demo PDF viewer')">
+
+                                View
+
+                            </button>
+
+                        </div>
+
+
+                        <div class="paper-item">
+
+                            <div>
+
+                                <strong>
+                                    Data Structures - 2023
+                                </strong>
+
+                                <small>
+                                    CSE • 3rd Semester
+                                </small>
+
+                            </div>
+
+                            <button onclick="alert('Demo PDF viewer')">
+
+                                View
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- ================= RIGHT SIDEBAR ================= -->
+
+            <aside class="subject-sidebar">
+
+
+                <div class="buy-card">
+
+                    <div class="buy-icon">
+
+                        <i class="fa-solid fa-book"></i>
+
+                    </div>
+
+                    <h2>
+                        Complete Notes
+                    </h2>
+
+                    <p>
+                        Data Structures
+                        Complete Notes
+                    </p>
+
+
+                    <div class="price">
+                        ₹50
+                    </div>
+
+
+                    <button onclick="addToCart('Data Structures Complete Notes', 50)" class="primary-btn full-btn">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        Buy Now
+
+                    </button>
+
+
+                    <div class="included">
+
+                        <h3>
+                            What You Get
+                        </h3>
+
+                        <p>
+                            <i class="fa-solid fa-check"></i>
+                            Complete Notes
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-check"></i>
+                            Complete Syllabus
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-check"></i>
+                            Important Questions
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-check"></i>
+                            Exam Tips
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-check"></i>
+                            Technical Knowledge
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FREE CONTENT -->
+
+                <div class="free-card">
+
+                    <h3>
+                        Free Resources
+                    </h3>
+
+                    <a href="syllabus.html">
+
+                        <i class="fa-solid fa-list"></i>
+
+                        Syllabus
+
+                    </a>
+
+
+                    <a href="pyq.html">
+
+                        <i class="fa-solid fa-file"></i>
+
+                        Previous Papers
+
+                    </a>
+
+
+                    <a href="tips.html">
+
+                        <i class="fa-solid fa-lightbulb"></i>
+
+                        Exam Tips
+
+                    </a>
+
+
+                    <a href="technical.html">
+
+                        <i class="fa-solid fa-code"></i>
+
+                        Technical Skills
+
+                    </a>
+
+                </div>
+
+
+            </aside>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+
+                <div class="logo">
+
+                    <i class="fa-solid fa-graduation-cap"></i>
+
+                    Study<span>Hub</span>
+
+                </div>
+
+                <p>
+                    Notes, papers, syllabus, skills
+                    and placement preparation for
+                    engineering students.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Platform
+                </h3>
+
+                <a href="notes.html">
+                    Notes
+                </a>
+
+                <a href="pyq.html">
+                    PYQ
+                </a>
+
+                <a href="syllabus.html">
+                    Syllabus
+                </a>
+
+                <a href="tips.html">
+                    Exam Tips
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Learning
+                </h3>
+
+                <a href="technical.html">
+                    Technical Skills
+                </a>
+
+                <a href="#">
+                    DSA
+                </a>
+
+                <a href="#">
+                    Web Development
+                </a>
+
+                <a href="#">
+                    Placement
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Account
+                </h3>
+
+                <a href="login.html">
+                    Login
+                </a>
+
+                <a href="register.html">
+                    Register
+                </a>
+
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 StudyHub. All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= CART ================= -->
+
+    <div id="cartPopup" class="cart-popup">
+
+        <h3>
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            Cart
+
+        </h3>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-total">
+
+            Total: ₹
+            <span id="cartTotal">0</span>
+
+        </div>
+
+        <button onclick="checkout()" class="checkout-btn">
+
+            Demo Checkout
+
+        </button>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
+```
